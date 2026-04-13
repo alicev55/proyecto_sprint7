@@ -32,7 +32,7 @@ pip install -r requirements.txt
 
 ### Aplicación en vivo
 La aplicación está desplegada en Render y puede accederse en:
-[https://tu-app-name.onrender.com/](https://tu-app-name.onrender.com/)
+[https://proyecto-sprint7-ugi2.onrender.com/](https://proyecto-sprint7-ugi2.onrender.com/)
 
 ### Ejecutar localmente
 Para ejecutar la aplicación en tu máquina local:
